@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+htmlcov/
+.coverage
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/coverage/
+frontend/playwright-report/
+frontend/test-results/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Local Databases & Temporary Audio
+*.db
+*.sqlite
+*.sqlite3
+tmp/
+temp_audio/
+backend/temp_audio/
+*.mp3
+*.wav
+*.webm
+*.ogg
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Keep generated placeholder dirs tracked via .gitkeep
+!reports/.gitkeep
+reports/RPT_*.pdf
